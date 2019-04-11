@@ -12,5 +12,5 @@
 
 Все данные кликабельны.
 
-Подписаться для Chrome: https://chrome.google.com/webstore/detail/toster-comfort/opmddoloccnldcfbglknhpjgcljkodko
-Подписаться для FireFox: https://addons.mozilla.org/ru/firefox/addon/toster-comfort/
+* Подписаться для Chrome: https://chrome.google.com/webstore/detail/toster-comfort/opmddoloccnldcfbglknhpjgcljkodko
+* Подписаться для FireFox: https://addons.mozilla.org/ru/firefox/addon/toster-comfort/
