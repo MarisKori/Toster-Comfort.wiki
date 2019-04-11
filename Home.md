@@ -11,3 +11,6 @@
 Ну и последним штрихом подгружается информация о карме с Хабра (если она есть).
 
 Все данные кликабельны.
+
+Подписаться для Chrome: https://chrome.google.com/webstore/detail/toster-comfort/opmddoloccnldcfbglknhpjgcljkodko
+Подписаться для FireFox: https://addons.mozilla.org/ru/firefox/addon/toster-comfort/
